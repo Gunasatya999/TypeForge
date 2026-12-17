@@ -1,0 +1,7 @@
+export * from './HomePage'
+export * from './ProfilePage'
+export * from './LoginPage'
+export * from './SignUpPage'
+export * from './LeaderboardPage'
+export * from './AchievementsPage'
+export * from './AiCoachPage'
